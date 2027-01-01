@@ -1,11 +1,11 @@
-# Exam Vault privacy policy
+# ClassLadder privacy policy
 
 Effective date: 1 January 2027  
 Contact: edu.service.helpline@gmail.com
 
 ## বাংলা
 
-Exam Vault প্রথম শ্রেণির শিশুদের পড়া অনুশীলনের অ্যাপ।
+ClassLadder প্রথম শ্রেণির শিশুদের পড়া অনুশীলনের অ্যাপ।
 
 - **ফোনেই থাকে:** অনুশীলনের উত্তর, অগ্রগতি, মক টেস্টের ফল আর সেটিংস। এগুলো আমাদের কোনো সার্ভারে পাঠানো হয় না।
 - **হাতের লেখা:** আঙুলের দাগ শুধু পর্দায় থাকে। সংরক্ষণ বা পাঠানো হয় না।
@@ -16,7 +16,7 @@ Exam Vault প্রথম শ্রেণির শিশুদের পড়
 
 ## English
 
-Exam Vault is a study practice app for Class 1 children.
+ClassLadder is a study practice app for Class 1 children.
 
 - **Stays on the phone:** practice answers, progress, mock test results and settings. They are not sent to any server of ours.
 - **Handwriting:** finger strokes are only shown on screen. They are not saved or sent.
