@@ -1,3 +1,5 @@
+<img src="logo.png" alt="ClassLadder" width="128">
+
 # ClassLadder privacy policy
 
 Effective date: 1 January 2027  
